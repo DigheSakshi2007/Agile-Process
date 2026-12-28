@@ -23,3 +23,14 @@ The main objective of this project is to reduce manual work, improve data manage
     Code Editor: Visual Studio Code
     Version Control: Git
     Repository Hosting: GitHub
+
+# Login Page 
+
+    Project Title – Department Management System
+    Username / Email
+    Password
+    Login Button
+    Forgot Password
+    Remember Me
+    User Role – Admin / Faculty
+
