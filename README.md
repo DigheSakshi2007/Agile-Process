@@ -3,10 +3,10 @@
 Department Management System
 # Team Members
 
-    Member 1: Your Name
-    Member 2: Team Member Name
-    Member 3: Team Member Name
-    Member 4: Team Member Name
+    Member 1: sakshi dighe
+    Member 2: prachi dere
+    Member 3: pradnya kadlag
+    Member 4:susmita gavande
 
  # Project Description
 
